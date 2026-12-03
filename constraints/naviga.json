@@ -24,6 +24,25 @@
           "data": {
             "email": {"optional":true}
           }
+        },
+        {
+          "name": "Avatar",
+          "description": "The author's picture, as set in Concept Admin",
+          "declares": {"type":"x-im/image"},
+          "maxCount": 1,
+          "attributes": {
+            "uuid": {}
+          },
+          "links": [
+            {
+              "declares": {"rel":"avatar", "type":"x-im/image"},
+              "count": 1,
+              "attributes": {
+                "uuid": {},
+                "uri": {"glob":["im://image/*"]}
+              }
+            }
+          ]
         }
       ],
       "properties": {

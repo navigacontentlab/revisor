@@ -7,6 +7,18 @@
   "modified": "2021-05-12T13:28:54Z",
   "meta": [
     {
+      "uuid": "4d53c4ba-3569-55d4-b986-a914200e57ce",
+      "type": "x-im/image",
+      "links": [
+        {
+          "uuid": "4d53c4ba-3569-55d4-b986-a914200e57ce",
+          "uri": "im://image/GPOin1VihRQjrktbQcRlGHKdcwQ.jpg",
+          "type": "x-im/image",
+          "rel": "avatar"
+        }
+      ]
+    },
+    {
       "id": "0",
       "type": "x-im/note",
       "data": {
