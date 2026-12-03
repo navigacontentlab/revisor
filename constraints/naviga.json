@@ -25,7 +25,14 @@
             "email": {"optional":true}
           }
         }
-      ]
+      ],
+      "properties": {
+        "imext:signature": {
+          "description": "The author's initials or short signature, as set in Concept Admin",
+          "value": {"allowEmpty":true},
+          "maxCount": 1
+        }
+      }
     },
     {
       "name": "Planning item",
