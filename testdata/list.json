@@ -1,0 +1,50 @@
+{
+  "uuid": "5f0c2a7e-3b1d-4c8e-9a6f-2d4b8e1c7a90",
+  "type": "x-im/list",
+  "uri": "im://list/5f0c2a7e-3b1d-4c8e-9a6f-2d4b8e1c7a90",
+  "title": "Front page",
+  "meta": [
+    {
+      "type": "x-im/list",
+      "data": {
+        "limit": "10",
+        "description": "The top stories",
+        "type": ""
+      }
+    }
+  ],
+  "links": [
+    {
+      "type": "x-im/channel",
+      "rel": "channel",
+      "title": "Web",
+      "uuid": "a3b8f6d2-1c4e-4f7a-8b9d-0e2c5f7a1b3d"
+    },
+    {
+      "type": "x-imid/organisation",
+      "rel": "shared-with",
+      "title": "example",
+      "uri": "imid://organisation/example",
+      "links": [
+        {
+          "type": "x-imid/unit",
+          "rel": "affiliation",
+          "title": "example",
+          "uri": "imid://unit/example"
+        }
+      ]
+    }
+  ],
+  "content": [
+    {
+      "type": "x-im/article",
+      "uuid": "0b7e4f2a-6c1d-4e9b-8a3f-5d2c7e1b9a04",
+      "title": "A story"
+    },
+    {
+      "type": "x-im/package",
+      "uuid": "7c2e9a1b-4d6f-4b8e-a0c3-1f5d9e2b7a68"
+    }
+  ],
+  "status": "draft"
+}
