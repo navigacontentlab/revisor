@@ -296,6 +296,70 @@
           "maxCount": 1
         }
       }
+    },
+    {
+      "name": "List",
+      "description": "An editorial list: ordered members as content blocks",
+      "declares": "x-im/list",
+      "attributes": {
+        "uri": {"glob":["im://list/*"]}
+      },
+      "meta": [
+        {
+          "name": "List settings",
+          "declares": {"type":"x-im/list"},
+          "count": 1,
+          "data": {
+            "limit": {"format":"int"},
+            "description": {"optional":true, "allowEmpty":true},
+            "type": {"optional":true, "allowEmpty":true}
+          }
+        }
+      ],
+      "links": [
+        {
+          "declares": {"rel":"channel", "type":"x-im/channel"},
+          "attributes": {
+            "title": {},
+            "uuid": {"optional":true}
+          }
+        },
+        {
+          "name": "Units the list is shared with",
+          "declares": {"rel":"shared-with", "type":"x-imid/organisation"},
+          "attributes": {
+            "title": {},
+            "uri": {"glob":["imid://organisation/*"]}
+          },
+          "links": [
+            {
+              "declares": {"rel":"affiliation", "type":"x-imid/unit"},
+              "attributes": {
+                "title": {},
+                "uri": {"glob":["imid://unit/*"]}
+              }
+            }
+          ]
+        }
+      ],
+      "content": [
+        {
+          "name": "Article member",
+          "declares": {"type":"x-im/article"},
+          "attributes": {
+            "uuid": {},
+            "title": {"optional":true}
+          }
+        },
+        {
+          "name": "Package member",
+          "declares": {"type":"x-im/package"},
+          "attributes": {
+            "uuid": {},
+            "title": {"optional":true}
+          }
+        }
+      ]
     }
   ],
   "meta": [
@@ -373,13 +437,20 @@
     {
       "declares": {"type":"x-im/newsvalue"},
       "data": {
-        "duration": {"format": "int"},
+        "duration": {
+          "format": "int",
+          "optional": true
+        },
         "score": {"format": "int"},
         "end": {
           "format": "int",
-          "allowEmpty": true
+          "allowEmpty": true,
+          "optional": true
         },
-        "format": {"const": "lifetimecode"},
+        "format": {
+          "const": "lifetimecode",
+          "optional": true
+        },
         "text": {"optional":true},
         "description": {"optional":true}
       }
@@ -761,6 +832,14 @@
           "allowEmpty": true
         }
       },
+      "meta": [
+        {
+          "declares": {"type":"x-im/generic-property"},
+          "data": {
+            "imagetype": {"optional": true}
+          }
+        }
+      ],
       "links": [
         {
           "declares": {"rel":"self"},
