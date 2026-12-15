@@ -24,8 +24,34 @@
           "data": {
             "email": {"optional":true}
           }
+        },
+        {
+          "name": "Avatar",
+          "description": "The author's picture, as set in Concept Admin",
+          "declares": {"type":"x-im/image"},
+          "maxCount": 1,
+          "attributes": {
+            "uuid": {}
+          },
+          "links": [
+            {
+              "declares": {"rel":"avatar", "type":"x-im/image"},
+              "count": 1,
+              "attributes": {
+                "uuid": {},
+                "uri": {"glob":["im://image/*"]}
+              }
+            }
+          ]
         }
-      ]
+      ],
+      "properties": {
+        "imext:signature": {
+          "description": "The author's initials or short signature, as set in Concept Admin",
+          "value": {"allowEmpty":true},
+          "maxCount": 1
+        }
+      }
     },
     {
       "name": "Planning item",
