@@ -1136,13 +1136,14 @@
       "maxCount": 1
     },
     "definition": {
+      "description": "A concept's short and long description, roles drol:short and drol:long",
       "parameters": {
         "role": {
           "glob": ["*:*"]
         }
       },
       "value": {},
-      "maxCount": 1
+      "maxCount": 2
     },
     "infoSource": {
       "parameters": {

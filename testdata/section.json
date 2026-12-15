@@ -74,6 +74,13 @@
       }
     },
     {
+      "name": "definition",
+      "value": "Everything about gardens, allotments and growing your own vegetables.",
+      "parameters": {
+        "role": "drol:long"
+      }
+    },
+    {
       "name": "conceptid",
       "parameters": {
         "created": "",
