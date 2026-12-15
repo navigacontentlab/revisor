@@ -176,6 +176,89 @@
       }
     },
     {
+      "name": "Channel",
+      "description": "A publication channel concept, as Concept Admin saves it",
+      "declares": "x-im/channel"
+    },
+    {
+      "name": "Section",
+      "description": "A section concept, as Concept Admin and Writer save it",
+      "declares": "x-im/section"
+    },
+    {
+      "name": "Story",
+      "description": "A story concept, as Concept Admin and Writer save it",
+      "declares": "x-im/story"
+    },
+    {
+      "name": "Category",
+      "description": "A category concept",
+      "declares": "x-im/category"
+    },
+    {
+      "name": "Place",
+      "description": "A place concept",
+      "declares": "x-im/place"
+    },
+    {
+      "name": "Person",
+      "description": "A person concept",
+      "declares": "x-im/person"
+    },
+    {
+      "name": "Organisation",
+      "description": "An organisation concept",
+      "declares": "x-im/organisation"
+    },
+    {
+      "name": "Topic",
+      "description": "A topic concept",
+      "declares": "x-im/topic"
+    },
+    {
+      "name": "Concept documents",
+      "description": "What concepts other than authors have beside their name, definition and concept id: a picture and same-as links to products",
+      "match": {
+        "type": {
+          "enum": [
+            "x-im/channel", "x-im/section", "x-im/story", "x-im/category",
+            "x-im/place", "x-im/person", "x-im/organisation", "x-im/topic"
+          ]
+        }
+      },
+      "links": [
+        {
+          "name": "Product",
+          "description": "The product the concept is the same as, e.g. a channel's paper",
+          "declares": {"rel": "same-as", "type": "x-im/product"},
+          "attributes": {
+            "uri": {"glob": ["im://product/*"]}
+          }
+        }
+      ],
+      "meta": [
+        {
+          "name": "Avatar",
+          "description": "The concept's picture, as set in Concept Admin",
+          "declares": {"type": "x-im/image"},
+          "maxCount": 1,
+          "attributes": {
+            "uuid": {}
+          },
+          "links": [
+            {
+              "declares": {"rel": "avatar", "type": "x-im/image"},
+              "count": 1,
+              "attributes": {
+                "uuid": {},
+                "uri": {"glob": ["im://image/*"]}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "declares": "x-im/article",
       "properties": {
         "imext:haspublishedversion": {
@@ -1053,13 +1136,14 @@
       "maxCount": 1
     },
     "definition": {
+      "description": "A concept's short and long description, roles drol:short and drol:long",
       "parameters": {
         "role": {
           "glob": ["*:*"]
         }
       },
       "value": {},
-      "maxCount": 1
+      "maxCount": 2
     },
     "infoSource": {
       "parameters": {

@@ -1,0 +1,96 @@
+{
+  "uuid": "9a203a45-4b87-4ba8-86b9-19637cc7173b",
+  "type": "x-im/section",
+  "uri": "im://section/9a203a45-4b87-4ba8-86b9-19637cc7173b",
+  "title": "Gardening",
+  "created": "2026-05-12T21:04:56Z",
+  "modified": "2026-05-12T21:04:56Z",
+  "meta": [
+    {
+      "id": "0",
+      "type": "x-im/note",
+      "data": {
+        "text": ""
+      }
+    }
+  ],
+  "links": [
+    {
+      "uri": "imid://user/sub/ac883f4d-8acc-4169-96d8-05b06c2de55d",
+      "type": "x-imid/user",
+      "title": "John Williams",
+      "rel": "creator",
+      "links": [
+        {
+          "uri": "imid://organisation/example",
+          "type": "x-imid/organisation",
+          "title": "example",
+          "rel": "affiliation",
+          "links": [
+            {
+              "uri": "imid://unit/example",
+              "type": "x-imid/unit",
+              "title": "example",
+              "rel": "affiliation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uri": "im://product/EXAMPLE_DAILY",
+      "type": "x-im/product",
+      "rel": "same-as"
+    },
+    {
+      "uri": "imid://user/sub/ac883f4d-8acc-4169-96d8-05b06c2de55d",
+      "type": "x-imid/user",
+      "title": "John Williams",
+      "rel": "updater",
+      "links": [
+        {
+          "uri": "imid://organisation/example",
+          "type": "x-imid/organisation",
+          "title": "example",
+          "rel": "affiliation",
+          "links": [
+            {
+              "uri": "imid://unit/example",
+              "type": "x-imid/unit",
+              "title": "example",
+              "rel": "affiliation"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "definition",
+      "value": "Gardens and allotments",
+      "parameters": {
+        "role": "drol:short"
+      }
+    },
+    {
+      "name": "definition",
+      "value": "Everything about gardens, allotments and growing your own vegetables.",
+      "parameters": {
+        "role": "drol:long"
+      }
+    },
+    {
+      "name": "conceptid",
+      "parameters": {
+        "created": "",
+        "creator": "",
+        "modified": "",
+        "qcode": "",
+        "uri": "im://section/9a203a45-4b87-4ba8-86b9-19637cc7173b"
+      }
+    }
+  ],
+  "status": "draft",
+  "provider": "writer"
+}
