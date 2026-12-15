@@ -1,0 +1,87 @@
+{
+  "uuid": "5b0c7f3e-2d6a-4c1e-9f3b-8a7d6e5c4b3a",
+  "type": "x-im/channel",
+  "uri": "im://channel/5b0c7f3e-2d6a-4c1e-9f3b-8a7d6e5c4b3a",
+  "title": "Example Daily",
+  "created": "2022-06-13T06:29:02Z",
+  "modified": "2026-12-11T15:04:53Z",
+  "meta": [
+    {
+      "uuid": "43ff2ec6-2599-5a9e-971d-03bc6ac18b7f",
+      "type": "x-im/image",
+      "links": [
+        {
+          "uuid": "43ff2ec6-2599-5a9e-971d-03bc6ac18b7f",
+          "uri": "im://image/Q5r50U83X_ez1P-pmYvH8MIlH_I.jpg",
+          "type": "x-im/image",
+          "rel": "avatar"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "uri": "imid://user/sub/ac883f4d-8acc-4169-96d8-05b06c2de55d",
+      "type": "x-imid/user",
+      "title": "John Williams",
+      "rel": "creator",
+      "links": [
+        {
+          "uri": "imid://organisation/example",
+          "type": "x-imid/organisation",
+          "title": "example",
+          "rel": "affiliation",
+          "links": [
+            {
+              "uri": "imid://unit/example",
+              "type": "x-imid/unit",
+              "title": "example",
+              "rel": "affiliation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uri": "im://product/EXAMPLE_DAILY",
+      "type": "x-im/product",
+      "rel": "same-as"
+    },
+    {
+      "uri": "imid://user/sub/ac883f4d-8acc-4169-96d8-05b06c2de55d",
+      "type": "x-imid/user",
+      "title": "John Williams",
+      "rel": "updater",
+      "links": [
+        {
+          "uri": "imid://organisation/example",
+          "type": "x-imid/organisation",
+          "title": "example",
+          "rel": "affiliation",
+          "links": [
+            {
+              "uri": "imid://unit/example",
+              "type": "x-imid/unit",
+              "title": "example",
+              "rel": "affiliation"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "conceptid",
+      "parameters": {
+        "created": "",
+        "creator": "",
+        "modified": "",
+        "qcode": "",
+        "uri": "im://channel/5b0c7f3e-2d6a-4c1e-9f3b-8a7d6e5c4b3a"
+      }
+    }
+  ],
+  "status": "usable",
+  "provider": "Concept Admin"
+}
