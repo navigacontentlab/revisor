@@ -41,33 +41,5 @@
       }
     ],
     "error": "must match \"imid://unit/*\""
-  },
-  {
-    "entity": [
-      {
-        "refType": "data attribute",
-        "name": "filename"
-      },
-      {
-        "refType": "block",
-        "kind": "meta",
-        "type": "x-im/image"
-      }
-    ],
-    "error": "unknown attribute"
-  },
-  {
-    "entity": [
-      {
-        "refType": "data attribute",
-        "name": "originalFilename"
-      },
-      {
-        "refType": "block",
-        "kind": "meta",
-        "type": "x-im/image"
-      }
-    ],
-    "error": "unknown attribute"
   }
 ]

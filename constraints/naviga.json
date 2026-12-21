@@ -382,7 +382,37 @@
               "optional": true
             },
             "copyright": {"optional":true},
-            "mimeType": {"optional":true}
+            "mimeType": {"optional":true},
+            "altText": {
+              "optional": true,
+              "description": "Alt text, as Naviga Photos saves it"
+            },
+            "photographer": {
+              "optional": true,
+              "description": "Original image photographer, from the file's metadata (IPTC Byline, XMP dc:creator)"
+            },
+            "Photographer": {
+              "optional": true,
+              "description": "The photographers' names, as Naviga Photos saves them next to the author links"
+            },
+            "aiDescription": {
+              "optional": true,
+              "description": "Description suggested by Naviga Photos' AI"
+            },
+            "photoDateTime": {
+              "format": "RFC3339",
+              "allowEmpty": true,
+              "optional": true,
+              "description": "Photo date and time, as Naviga Photos saves it next to photoDate"
+            },
+            "originalFilename": {
+              "optional": true,
+              "description": "The uploaded file's name"
+            },
+            "filename": {
+              "optional": true,
+              "description": "The file's name, as Naviga Photos saves it"
+            }
           }
         }
       ],
