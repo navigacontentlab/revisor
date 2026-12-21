@@ -1,0 +1,54 @@
+{
+  "uuid": "95d2407d-e350-5969-9977-60060951358e",
+  "type": "x-im/image",
+  "uri": "im://image/1HAgaVITCDb3XNzeZJvIbCQXGfk.jpg",
+  "created": "2026-12-21T12:10:03Z",
+  "modified": "2026-12-21T22:11:37.570Z",
+  "status": "draft",
+  "meta": [
+    {
+      "id": "979c446a-fc48-42a7-a3d6-04b761a5079b",
+      "type": "x-im/image",
+      "data": {
+        "Photographer": "Bernhard Filser",
+        "aiDescription": "A Ferris wheel by the water",
+        "altText": "Alt text",
+        "copyright": "Bernhard Filser",
+        "credit": "Credit",
+        "filename": "pariserhjulet-ubat.jpg",
+        "height": "1152",
+        "instructions": "Instruction",
+        "mimeType": "image/jpeg",
+        "objectName": "pariserhjulet-ubat.jpg",
+        "originalFilename": "pariserhjulet-ubat.jpg",
+        "photoDate": "2026-12-21T00:00:00.000Z",
+        "photoDateTime": "2026-12-21T00:00:00.000Z",
+        "photographer": "Photo person",
+        "source": "Source",
+        "text": "Description",
+        "width": "2048"
+      }
+    }
+  ],
+  "links": [
+    {
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "type": "x-im/author",
+      "title": "Bernhard Filser",
+      "rel": "author"
+    },
+    {
+      "uuid": "2ae9b2c2-d4d7-36de-a81a-5734d12947db",
+      "type": "x-im/person",
+      "title": "Emma Egan",
+      "rel": "subject"
+    },
+    {
+      "uri": "navimg://batch/d72d0b04-edb0-469b-b047-a8f14f8cf210",
+      "rel": "batch"
+    }
+  ],
+  "properties": [
+    {"name": "filename", "value": "1HAgaVITCDb3XNzeZJvIbCQXGfk.jpg"}
+  ]
+}
